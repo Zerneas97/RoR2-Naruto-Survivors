@@ -6,7 +6,7 @@ Playable Naruto characters for Risk of Rain 2, with their Naruto Shippuden: Ulti
 
 | Mod | What it is | Thunderstore |
 |---|---|---|
-| **KizunaMod** | Team gifts: each character gives something of his own to every ally, any survivor. Also the Final Valley expansion (BETA): a secret stage with rival Naruto and Sasuke bosses and their items, the Valley of the End title screen, the English/Japanese voices switch and the Naruto and Sasuke families in the character select (with Survariants). Required by the survivors below. | [Zerneas-KizunaMod](https://thunderstore.io/package/Zerneas/KizunaMod/) |
+| **KizunaMod** | Team gifts: each character gives something of his own to every ally, any survivor; team-ups when partners' techniques meet. Also the Final Valley expansion (BETA): a secret stage with rival Naruto and Sasuke bosses and their items, the Valley of the End title screen, the English/Japanese voices switch and the Naruto and Sasuke families in the character select (with Survariants). Required by the survivors below. | [Zerneas-KizunaMod](https://thunderstore.io/package/Zerneas/KizunaMod/) |
 | **NarutoSageMod** | Sage Mode Naruto: natural energy, Frog Kumite, Big Ball Rasengan, Rasen-Shuriken, Six-Tails form. | [Zerneas-NarutoSageMod](https://thunderstore.io/package/Zerneas/NarutoSageMod/) |
 | **SasukeMangekyouMod** | Taka Sasuke: Sharingan marks, Susanoo, Kusanagi, Chidori, Amaterasu, awakened Mangekyō form. | [Zerneas-SasukeMangekyouMod](https://thunderstore.io/package/Zerneas/SasukeMangekyouMod/) |
 | **MinatoMod** | Minato, the Yellow Flash: Hiraishin kunai, seals, Rasengan, Senkō, Nine-Tails Chakra Mode. | [Zerneas-MinatoMod](https://thunderstore.io/package/Zerneas/MinatoMod/) |
@@ -17,6 +17,8 @@ Playable Naruto characters for Risk of Rain 2, with their Naruto Shippuden: Ulti
 | **HakuMod** | Haku, the Demonic Ice Mirrors: ice mirrors you set, go into and strike from, Hyoton needles, Sensatsu Suisho, Tsubame Fubuki, the dome of demonic mirrors. | [Zerneas-HakuMod](https://thunderstore.io/package/Zerneas/HakuMod/) |
 | **ZabuzaMod** | Zabuza, the Demon of the Hidden Mist: his own mist, the Kubikiribōchō that drinks iron, Suiryudan, Decapitation, the Demon form. | [Zerneas-ZabuzaMod](https://thunderstore.io/package/Zerneas/ZabuzaMod/) |
 | **KabutoMod** | Kabuto Yakushi: snakes, ANBU corpses, the Edo Tensei that raises other Naruto characters, the white snake form. | [Zerneas-KabutoMod](https://thunderstore.io/package/Zerneas/KabutoMod/) |
+| **MadaraMod** | Madara Uchiha: gunbai and chain, walls of fire, Uchiha Gaeshi, meteors that grow with his Dance, the Rinnegan's wood and the Perfect Susanoo. | [Zerneas-MadaraMod](https://thunderstore.io/package/Zerneas/MadaraMod/) |
+| **HashiramaMod** | Hashirama Senju: healing cells, Wood Release roots, dragons and forests, Sage Mode and the Wood Golem. | [Zerneas-HashiramaMod](https://thunderstore.io/package/Zerneas/HashiramaMod/) |
 
 ## Install
 
@@ -36,6 +38,7 @@ Use [r2modman](https://thunderstore.io/package/ebkr/r2modman/) or the Thundersto
 | ![Kabuto](media/kabuto_intro.gif) | ![Kabuto: Edo Tensei](media/kabuto_edo.gif) |
 | ![Kizuna: the Final Valley](media/kizuna_valley.gif) | ![Kizuna: Six Paths entrance](media/kizuna_intro_sixpaths.gif) |
 | ![Kizuna gift: Kabuto](media/kizuna_gift_kabuto.gif) | ![Kizuna gift: Haku](media/kizuna_gift_haku.gif) |
+| ![Madara](media/madara_perfect.gif) | ![Hashirama](media/hashirama_forest.gif) |
 
 ## Screenshots
 
