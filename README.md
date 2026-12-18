@@ -2,53 +2,37 @@
 
 [![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DVMXe8fsnN) [![Naruto Collection](https://img.shields.io/badge/All%20characters-Naruto%20Collection-f2a040?style=for-the-badge)](https://thunderstore.io/c/riskofrain2/p/Zerneas/NarutoCollection/) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/kizunaofzerneas)
 
-Playable Naruto characters for Risk of Rain 2, with their Naruto Shippuden: Ultimate Ninja Storm 4 models, animations and voices, built to scale like vanilla survivors.
+Twelve playable Naruto characters for Risk of Rain 2, with their *Naruto Shippuden: Ultimate Ninja Storm 4* models, animations and voices, built to scale like vanilla survivors. Plus **Kizuna**: gifts and team-ups between them, and the Final Valley.
 
-| Mod | What it is | Thunderstore |
-|---|---|---|
-| **KizunaMod** | Team gifts: each character gives something of his own to every ally, any survivor; team-ups when partners' techniques meet. Also the Final Valley expansion (BETA): a secret stage with rival Naruto and Sasuke bosses and their items, the Valley of the End title screen, the English/Japanese voices switch and the Naruto and Sasuke families in the character select (with Survariants). Required by the survivors below. | [Zerneas-KizunaMod](https://thunderstore.io/package/Zerneas/KizunaMod/) |
-| **NarutoSageMod** | Sage Mode Naruto: natural energy, Frog Kumite, Big Ball Rasengan, Rasen-Shuriken, Six-Tails form. | [Zerneas-NarutoSageMod](https://thunderstore.io/package/Zerneas/NarutoSageMod/) |
-| **SasukeMangekyouMod** | Taka Sasuke: Sharingan marks, Susanoo, Kusanagi, Chidori, Amaterasu, awakened Mangekyō form. | [Zerneas-SasukeMangekyouMod](https://thunderstore.io/package/Zerneas/SasukeMangekyouMod/) |
-| **MinatoMod** | Minato, the Yellow Flash: Hiraishin kunai, seals, Rasengan, Senkō, Nine-Tails Chakra Mode. | [Zerneas-MinatoMod](https://thunderstore.io/package/Zerneas/MinatoMod/) |
-| **NarutoShippudenMod** | Naruto: shadow clones that learn for him, Rasengan, Fuma Shuriken, Rasen-Shuriken, Four-Tails form. | [Zerneas-NarutoShippudenMod](https://thunderstore.io/package/Zerneas/NarutoShippudenMod/) |
-| **SasukeShippudenMod** | Sasuke: fire heats the sky, lightning cashes it in: Kusanagi, Katon, Chidori, Kirin, Cursed Seal form. | [Zerneas-SasukeShippudenMod](https://thunderstore.io/package/Zerneas/SasukeShippudenMod/) |
-| **NarutoSixPathsMod** | Six Paths Naruto: Truth-Seeking Orbs, flight, Lava Release Rasen-Shuriken, Kurama's Arms, the Ōgi of Kurama's avatar. | [Zerneas-NarutoSixPathsMod](https://thunderstore.io/package/Zerneas/NarutoSixPathsMod/) |
-| **SasukeRinneganMod** | Rinnegan Sasuke: the latent Susanoo, Amenotejikara, black Chidori, Chibaku Tensei, the Ōgi of Indra's Arrow. | [Zerneas-SasukeRinneganMod](https://thunderstore.io/package/Zerneas/SasukeRinneganMod/) |
-| **HakuMod** | Haku, the Demonic Ice Mirrors: ice mirrors you set, go into and strike from, Hyoton needles, Sensatsu Suisho, Tsubame Fubuki, the dome of demonic mirrors. | [Zerneas-HakuMod](https://thunderstore.io/package/Zerneas/HakuMod/) |
-| **ZabuzaMod** | Zabuza, the Demon of the Hidden Mist: his own mist, the Kubikiribōchō that drinks iron, Suiryudan, Decapitation, the Demon form. | [Zerneas-ZabuzaMod](https://thunderstore.io/package/Zerneas/ZabuzaMod/) |
-| **KabutoMod** | Kabuto Yakushi: snakes, ANBU corpses, the Edo Tensei that raises other Naruto characters, the white snake form. | [Zerneas-KabutoMod](https://thunderstore.io/package/Zerneas/KabutoMod/) |
-| **MadaraMod** | Madara Uchiha: gunbai and chain, walls of fire, Uchiha Gaeshi, meteors that grow with his Dance, the Rinnegan's wood and the Perfect Susanoo. | [Zerneas-MadaraMod](https://thunderstore.io/package/Zerneas/MadaraMod/) |
-| **HashiramaMod** | Hashirama Senju: healing cells, Wood Release roots, dragons and forests, Sage Mode and the Wood Golem. | [Zerneas-HashiramaMod](https://thunderstore.io/package/Zerneas/HashiramaMod/) |
+| | |
+|:-:|:-:|
+| ![Naruto: Kurama Link](media/collection/1_naruto_kurama_link.gif) | ![Sasuke: Kirin](media/collection/2_sasuke_kirin.gif) |
+| ![Minato: Senko](media/collection/3_minato_senko.gif) | ![Kabuto: Edo Tensei](media/collection/4_kabuto_edo_tensei.gif) |
+| ![Sasuke (Rinnegan): Perfect Susanoo](media/collection/5_rinnegan_perfect_susanoo.gif) | ![Naruto (Six Paths) and Sasuke (Rinnegan) arrive together](media/collection/6_sixpaths_rinnegan_entrance.gif) |
+| ![Madara + Hashirama: Forest Ablaze](media/collection/7_madara_hashirama_forest_ablaze.gif) | ![Zabuza + Haku: Ice Dragon](media/collection/8_zabuza_haku_ice_dragon.gif) |
+| ![Sage Naruto + Taka Sasuke: Rasen-Shuriken: Enton](media/collection/9_sage_taka_black_rasen_shuriken.gif) | ![The Final Valley](media/collection/10_valley_rival.gif) |
+
+## The mods
+
+| | Mod | What it is |
+|:-:|:-|:-|
+| ![](media/icons/portrait_naruto.png) | [**Naruto**](https://thunderstore.io/c/riskofrain2/p/Zerneas/NarutoShippudenMod/) | Shadow clones that learn for him, Rasengan, Fuma Shuriken, Rasen-Shuriken; the Four-Tails or the Kurama Chakra Mode. |
+| ![](media/icons/portrait_sasuke.png) | [**Sasuke**](https://thunderstore.io/c/riskofrain2/p/Zerneas/SasukeShippudenMod/) | Fire heats the sky, lightning cashes it in: Kusanagi, Katon, Chidori, Kirin; the Cursed Seal. |
+| ![](media/icons/portrait_sage.png) | [**Sage Naruto**](https://thunderstore.io/c/riskofrain2/p/Zerneas/NarutoSageMod/) | Natural energy, Frog Kumite, Frog Call, Big Ball Rasengan, Rasen-Shuriken; the Six-Tails. |
+| ![](media/icons/portrait_taka.png) | [**Taka Sasuke**](https://thunderstore.io/c/riskofrain2/p/Zerneas/SasukeMangekyouMod/) | Sharingan marks, perfect dodges, Chidori, Amaterasu; the awakened Mangekyō or the armed Susanoo. |
+| ![](media/icons/portrait_minato.png) | [**Minato**](https://thunderstore.io/c/riskofrain2/p/Zerneas/MinatoMod/) | The Yellow Flash: Hiraishin kunai, seals, Rasengan, Senkō; the Nine-Tails Chakra Mode. |
+| ![](media/icons/portrait_sixpaths.png) | [**Naruto (Six Paths)**](https://thunderstore.io/c/riskofrain2/p/Zerneas/NarutoSixPathsMod/) | Truth-Seeking Orbs, flight, Lava Release Rasen-Shuriken, Kurama's Arms; the Ōgi or the giant Kurama. |
+| ![](media/icons/portrait_rinnegan.png) | [**Sasuke (Rinnegan)**](https://thunderstore.io/c/riskofrain2/p/Zerneas/SasukeRinneganMod/) | The latent Susanoo, Amenotejikara, black Chidori, Chibaku Tensei; Indra's Arrow or the Perfect Susanoo. |
+| ![](media/icons/portrait_haku.png) | [**Haku**](https://thunderstore.io/c/riskofrain2/p/Zerneas/HakuMod/) | Ice mirrors you set, go into and strike from, Hyōton needles, Tsubame Fubuki; the dome of demonic mirrors. |
+| ![](media/icons/portrait_zabuza.png) | [**Zabuza**](https://thunderstore.io/c/riskofrain2/p/Zerneas/ZabuzaMod/) | His own mist, the Kubikiribōchō that drinks iron, Suiryūdan, Decapitation; the Demon. |
+| ![](media/icons/portrait_kabuto.png) | [**Kabuto**](https://thunderstore.io/c/riskofrain2/p/Zerneas/KabutoMod/) | Snakes, ANBU corpses, the Edo Tensei that raises other Naruto characters; the white snake. |
+| ![](media/icons/portrait_madara.png) | [**Madara**](https://thunderstore.io/c/riskofrain2/p/Zerneas/MadaraMod/) | Gunbai and chain, walls of fire, Uchiha Gaeshi, meteors that grow with his Dance; the Rinnegan and the Perfect Susanoo. |
+| ![](media/icons/portrait_hashirama.png) | [**Hashirama**](https://thunderstore.io/c/riskofrain2/p/Zerneas/HashiramaMod/) | Healing cells, Wood Release roots, dragons and forests; Sage Mode and the Wood Golem. |
+| | [**Kizuna**](https://thunderstore.io/c/riskofrain2/p/Zerneas/KizunaMod/) | Team gifts for every ally, team-ups between partners, joint entrances, the Valley of the End title screen, and the Final Valley expansion (BETA). Required by every character. |
 
 ## Install
 
 Use [r2modman](https://thunderstore.io/package/ebkr/r2modman/) or the Thunderstore Mod Manager. The [**Naruto Collection**](https://thunderstore.io/c/riskofrain2/p/Zerneas/NarutoCollection/) modpack installs every character at once; or install the survivor you want: dependencies (including KizunaMod) come with it.
-
-## In action
-
-| | |
-|:-:|:-:|
-| ![Naruto](media/naruto_rasenshuriken.gif) | ![Sasuke](media/sasuke_cursedseal.gif) |
-| ![Sage Naruto](media/sage_sixtails.gif) | ![Taka Sasuke](media/taka_amaterasu.gif) |
-| ![Minato](media/minato_senko.gif) | ![Sasuke](media/sasuke_kirin.gif) |
-| ![Six Paths Naruto](media/sixpaths_ogi.gif) | ![Rinnegan Sasuke](media/rinnegan_arrow.gif) |
-| ![Haku](media/haku_dome.gif) | ![Zabuza](media/zabuza_demon.gif) |
-| ![Kizuna: Hidden Mist Ice Dragon](media/kizuna_haku_zabuza.gif) | ![Kizuna: A Thousand Reflections](media/kizuna_haku_naruto.gif) |
-| ![Kizuna: Rasengan × Chidori](media/kizuna_naruto_sasuke.gif) | ![Kizuna: Enton: Rasen-Shuriken](media/kizuna_taka_sage.gif) |
-| ![Kabuto](media/kabuto_intro.gif) | ![Kabuto: Edo Tensei](media/kabuto_edo.gif) |
-| ![Kizuna: the Final Valley](media/kizuna_valley.gif) | ![Kizuna: Six Paths entrance](media/kizuna_intro_sixpaths.gif) |
-| ![Kizuna gift: Kabuto](media/kizuna_gift_kabuto.gif) | ![Kizuna gift: Haku](media/kizuna_gift_haku.gif) |
-| ![Madara](media/madara_perfect.gif) | ![Hashirama](media/hashirama_forest.gif) |
-
-## Screenshots
-
-| | |
-|---|---|
-| ![Sage Naruto](screenshots/sage_1_rasenshuriken.jpg) | ![Taka Sasuke](screenshots/taka_1_chidori.jpg) |
-| ![Minato](screenshots/minato_1_rasengan.jpg) | ![Kizuna combo](screenshots/kizuna_2_combo_sage_minato.jpg) |
-| ![Naruto](screenshots/naruto_1_rasenshuriken.jpg) | ![Sasuke](screenshots/sasuke_1_kirin.jpg) |
-
-More in [`screenshots/`](screenshots/).
 
 ## Join the community
 
@@ -60,7 +44,6 @@ Bug reports, suggestions for jutsu and the next characters, co-op partners and e
 
 - **Bug?** Open an [issue](../../issues/new/choose) with the *Bug report* form. Attach your `LogOutput.log` (r2modman → Settings → Debugging → *Copy LogOutput contents to clipboard*, or `BepInEx/LogOutput.log` in your profile folder).
 - **Idea or balance feedback?** Use the *Suggestion* form, or come to the Discord.
-- **Discord:** https://discord.gg/DVMXe8fsnN
 
 ## Support
 
