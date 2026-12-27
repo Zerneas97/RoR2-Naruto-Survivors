@@ -2,7 +2,7 @@
 
 [![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DVMXe8fsnN) [![Naruto Collection](https://img.shields.io/badge/All%20characters-Naruto%20Collection-f2a040?style=for-the-badge)](https://thunderstore.io/c/riskofrain2/p/Zerneas/NarutoCollection/) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/kizunaofzerneas)
 
-Twelve playable Naruto characters for Risk of Rain 2, with their *Naruto Shippuden: Ultimate Ninja Storm 4* models, animations and voices, built to scale like vanilla survivors. Plus **Kizuna**: gifts and team-ups between them, and the Final Valley.
+Seventeen playable Naruto characters for Risk of Rain 2, with their *Naruto Shippuden: Ultimate Ninja Storm 4* models, animations and voices, built to scale like vanilla survivors. Plus **Kizuna**: gifts and team-ups between them, and the Final Valley.
 
 | | |
 |:-:|:-:|
@@ -28,6 +28,11 @@ Twelve playable Naruto characters for Risk of Rain 2, with their *Naruto Shippud
 | ![](media/icons/portrait_kabuto.png) | [**Kabuto**](https://thunderstore.io/c/riskofrain2/p/Zerneas/KabutoMod/) | Snakes, ANBU corpses, the Edo Tensei that raises other Naruto characters; the white snake. |
 | ![](media/icons/portrait_madara.png) | [**Madara**](https://thunderstore.io/c/riskofrain2/p/Zerneas/MadaraMod/) | Gunbai and chain, walls of fire, Uchiha Gaeshi, meteors that grow with his Dance; the Rinnegan and the Perfect Susanoo. |
 | ![](media/icons/portrait_hashirama.png) | [**Hashirama**](https://thunderstore.io/c/riskofrain2/p/Zerneas/HashiramaMod/) | Healing cells, Wood Release roots, dragons and forests; Sage Mode and the Wood Golem. |
+| ![](media/icons/portrait_madara_sixpaths.png) | [**Madara (Six Paths)**](https://thunderstore.io/c/riskofrain2/p/Zerneas/MadaraSixPathsMod/) | Limbos, black lightning, a giant orb, flight; the Infinite Tsukuyomi. |
+| ![](media/icons/portrait_obito_juubi.png) | [**Obito (Ten-Tails)**](https://thunderstore.io/c/riskofrain2/p/Zerneas/ObitoJuubiMod/) | Black matter, the Enclosure, four Tailed Beast Balls; the Sword of Nunoboko. |
+| ![](media/icons/portrait_kakashi.png) | [**Kakashi**](https://thunderstore.io/c/riskofrain2/p/Zerneas/KakashiDSMod/) | Kamui's two eyes, the Raiju, Kamui Raikiri; the Perfect Susanoo. |
+| ![](media/icons/portrait_obito_war.png) | [**Obito (Great War)**](https://thunderstore.io/c/riskofrain2/p/Zerneas/ObitoWarMod/) | Intangible, wood branches, a Kamui vortex; the Gedo Statue and the Ten-Tails. |
+| ![](media/icons/portrait_guy.png) | [**Might Guy**](https://thunderstore.io/c/riskofrain2/p/Zerneas/MightGuyMod/) | Strong Fist, combos and the Eight Gates, up to Night Guy. |
 | | [**Kizuna**](https://thunderstore.io/c/riskofrain2/p/Zerneas/KizunaMod/) | Team gifts for every ally, team-ups between partners, joint entrances, the Valley of the End title screen, and the Final Valley expansion (BETA). Required by every character. |
 
 ## Install
